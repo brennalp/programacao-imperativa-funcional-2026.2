@@ -1,0 +1,1 @@
+Resposta: Alternativa B - 9 PROVA2026

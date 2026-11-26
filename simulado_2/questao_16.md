@@ -1,0 +1,1 @@
+Resposta: Alternativa C - 1 9

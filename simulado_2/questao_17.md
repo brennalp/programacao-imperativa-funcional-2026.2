@@ -1,0 +1,1 @@
+Resposta: Alternativa D - 8
