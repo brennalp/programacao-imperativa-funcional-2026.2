@@ -1,0 +1,1 @@
+Resposta: alternativa C — 5.

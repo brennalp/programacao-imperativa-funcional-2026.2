@@ -1,0 +1,1 @@
+Resposta: alternativa D — 3 7.

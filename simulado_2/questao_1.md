@@ -1,0 +1,1 @@
+Resposta: alternativa B — Y e, em seguida, Z.

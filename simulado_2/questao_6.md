@@ -1,0 +1,1 @@
+Resposta: alternativa A — 10.

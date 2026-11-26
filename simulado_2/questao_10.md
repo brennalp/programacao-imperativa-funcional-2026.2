@@ -1,0 +1,1 @@
+Resposta: alternatica C - 15
